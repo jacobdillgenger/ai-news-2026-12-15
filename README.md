@@ -1,10 +1,11 @@
 # AI News · 15 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **4** digests · **11** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **5** digests · **12** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 01:50 | 1 | [2026-12-15_0150.md](2026-12-15_0150.md) | Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build… |
 | 01:22 | 6 | [2026-12-15_0122.md](2026-12-15_0122.md) | Best Inference Platforms for Kimi K3.1 Pro and DeepSeek V4.1 Flash (December 2026) |
 | 01:00 | 1 | [2026-12-15_0100.md](2026-12-15_0100.md) | Google releases new Gemini agent, major Gemini Live upgrade |
 | 00:35 | 1 | [2026-12-15_0035.md](2026-12-15_0035.md) | Preserving human understanding in the age of superintelligence |
