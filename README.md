@@ -1,10 +1,11 @@
 # AI News · 15 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **16** digests · **39** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **17** digests · **43** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 07:59 | 4 | [2026-12-15_0759.md](2026-12-15_0759.md) | KI: Urteile mit ChatGPT bringen Richterin vor Disziplinargericht |
 | 07:39 | 2 | [2026-12-15_0739.md](2026-12-15_0739.md) | Exportkontrollen: Millisekunden-Ping soll Schmuggel mit Nvidia-Chips aufdecken |
 | 07:15 | 6 | [2026-12-15_0715.md](2026-12-15_0715.md) | Огромный суперкомпьютер Starbase на территории незаконной свалки: SpaceX вывезла 817 тонн… |
 | 06:46 | 6 | [2026-12-15_0646.md](2026-12-15_0646.md) | Посылки полетели: «Авито» тестирует экспресс-доставку самолётами за один день |
