@@ -1,10 +1,11 @@
 # AI News · 15 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **11** digests · **20** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **12** digests · **23** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 06:03 | 3 | [2026-12-15_0603.md](2026-12-15_0603.md) | Lire dans le cerveau ce que nous voyons et le retranscrire en vidéo, l’avancée fulgurante… |
 | 05:38 | 2 | [2026-12-15_0538.md](2026-12-15_0538.md) | Jean-Rémi King, chercheur CNRS chez Meta AI : « Notre modèle de cerveau offre une voie po… |
 | 05:12 | 2 | [2026-12-15_0512.md](2026-12-15_0512.md) | Apple's Siri AI is now on HomePod mini 2 |
 | 04:15 | 1 | [2026-12-15_0415.md](2026-12-15_0415.md) | UK orders Meta to open WhatsApp to third-party AI agents |
