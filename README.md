@@ -1,10 +1,11 @@
 # AI News · 15 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **8** digests · **15** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **9** digests · **16** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 04:15 | 1 | [2026-12-15_0415.md](2026-12-15_0415.md) | UK orders Meta to open WhatsApp to third-party AI agents |
 | 02:55 | 1 | [2026-12-15_0255.md](2026-12-15_0255.md) | Perplexity AI reveals Nvidia backed it with fresh funding at a cool $35B valuation |
 | 02:30 | 1 | [2026-12-15_0230.md](2026-12-15_0230.md) | Thinking Machines Lab Adds Zero-Mismatch RL Training to Tinker |
 | 02:12 | 1 | [2026-12-15_0212.md](2026-12-15_0212.md) | Cloudflare CEO: AI will make the internet safer, but expect some disruption first |
