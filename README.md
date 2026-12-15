@@ -1,10 +1,11 @@
 # AI News · 15 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **9** digests · **16** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **10** digests · **18** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 05:12 | 2 | [2026-12-15_0512.md](2026-12-15_0512.md) | Apple's Siri AI is now on HomePod mini 2 |
 | 04:15 | 1 | [2026-12-15_0415.md](2026-12-15_0415.md) | UK orders Meta to open WhatsApp to third-party AI agents |
 | 02:55 | 1 | [2026-12-15_0255.md](2026-12-15_0255.md) | Perplexity AI reveals Nvidia backed it with fresh funding at a cool $35B valuation |
 | 02:30 | 1 | [2026-12-15_0230.md](2026-12-15_0230.md) | Thinking Machines Lab Adds Zero-Mismatch RL Training to Tinker |
