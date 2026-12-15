@@ -1,10 +1,11 @@
 # AI News · 15 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **18** digests · **46** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **19** digests · **56** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 08:40 | 10 | [2026-12-15_0840.md](2026-12-15_0840.md) | Конкурент Starlink быстро растёт: Китай запустил 31-ю группу интернет-спутников на ракете… |
 | 08:17 | 3 | [2026-12-15_0817.md](2026-12-15_0817.md) | Oracle steigert Erlöse mit KI-Rechenzentren stärker als erwartet |
 | 07:59 | 4 | [2026-12-15_0759.md](2026-12-15_0759.md) | KI: Urteile mit ChatGPT bringen Richterin vor Disziplinargericht |
 | 07:39 | 2 | [2026-12-15_0739.md](2026-12-15_0739.md) | Exportkontrollen: Millisekunden-Ping soll Schmuggel mit Nvidia-Chips aufdecken |
