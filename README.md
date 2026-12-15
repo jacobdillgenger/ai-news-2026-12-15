@@ -1,10 +1,11 @@
 # AI News · 15 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **13** digests · **25** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **14** digests · **31** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 06:46 | 6 | [2026-12-15_0646.md](2026-12-15_0646.md) | Посылки полетели: «Авито» тестирует экспресс-доставку самолётами за один день |
 | 06:26 | 2 | [2026-12-15_0626.md](2026-12-15_0626.md) | Gemini Can Now Call Businesses, Book Services and Buy Things for You |
 | 06:03 | 3 | [2026-12-15_0603.md](2026-12-15_0603.md) | Lire dans le cerveau ce que nous voyons et le retranscrire en vidéo, l’avancée fulgurante… |
 | 05:38 | 2 | [2026-12-15_0538.md](2026-12-15_0538.md) | Jean-Rémi King, chercheur CNRS chez Meta AI : « Notre modèle de cerveau offre une voie po… |
