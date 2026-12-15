@@ -1,10 +1,11 @@
 # AI News · 15 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **6** digests · **13** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **7** digests · **14** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 02:30 | 1 | [2026-12-15_0230.md](2026-12-15_0230.md) | Thinking Machines Lab Adds Zero-Mismatch RL Training to Tinker |
 | 02:12 | 1 | [2026-12-15_0212.md](2026-12-15_0212.md) | Cloudflare CEO: AI will make the internet safer, but expect some disruption first |
 | 01:50 | 1 | [2026-12-15_0150.md](2026-12-15_0150.md) | Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build… |
 | 01:22 | 6 | [2026-12-15_0122.md](2026-12-15_0122.md) | Best Inference Platforms for Kimi K3.1 Pro and DeepSeek V4.1 Flash (December 2026) |
