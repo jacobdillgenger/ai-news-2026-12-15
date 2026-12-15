@@ -1,9 +1,10 @@
 # AI News · 15 Dec 2026
 
 > AI news digests for this day, collected automatically from public RSS feeds.
-> **2** digests · **4** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
+> **3** digests · **5** stories · times in CET · [About this account](https://github.com/jacobdillgenger)
 
 | Time | Stories | Digest | Top story |
 | :-- | --: | :-- | :-- |
+| 01:00 | 1 | [2026-12-15_0100.md](2026-12-15_0100.md) | Google releases new Gemini agent, major Gemini Live upgrade |
 | 00:35 | 1 | [2026-12-15_0035.md](2026-12-15_0035.md) | Preserving human understanding in the age of superintelligence |
 | 00:05 | 3 | [2026-12-15_0005.md](2026-12-15_0005.md) | Apple delays Watch AI features that listen to conversations indefinitely |
